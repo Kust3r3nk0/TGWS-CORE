@@ -281,3 +281,13 @@ CREATED -> STARTING -> RUNNING -> STOPPING -> STOPPED
 - Связанное ТЗ: [TGWS-CLODEX/docs/TECHNICAL_SPECIFICATION.md](https://github.com/Kust3r3nk0/TGWS-CLODEX/blob/main/docs/TECHNICAL_SPECIFICATION.md).
 
 Любое изменение P0, поведения MTProto, FFI API, модели безопасности или публичной конфигурации сопровождается ADR, соответствующим тестом и синхронизацией с мобильным ТЗ.
+
+## 15. Обязательное соответствие актуальному upstream Flowseal
+
+TGWS-CORE является владельцем функциональной и протокольной совместимости с оригинальным TG-WS Proxy. Цель — соответствие последней стабильной версии upstream с непрерывным отслеживанием main. Номер версии сам по себе не доказывает parity.
+
+Обязательный процесс, частота мониторинга, SLA анализа/переноса, release gates, матрица функций и правила platform deviation определены в [UPSTREAM_COMPATIBILITY_AND_SYNC.md](./UPSTREAM_COMPATIBILITY_AND_SYNC.md). Этот документ является частью настоящего ТЗ.
+
+**На 2026-11-29 baseline-кандидат:** Flowseal v1.12.0, commit `3fc8b9ee984fc36f52d59b2323735dc8d681864d`. Это только исходная точка инвентаризации, не утверждение о совместимости TGWS. Фиксация baseline и заполнение матрицы — обязательный этап до реализации runtime.
+
+CORE не может выпускать версию с неизвестным upstream baseline, необработанными critical protocol/security changes или непроверенными обязательными функциями. См. [baseline](../upstream/BASELINE.md) и [compatibility matrix](../upstream/COMPATIBILITY_MATRIX.md).
