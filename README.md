@@ -56,4 +56,9 @@
 - [Техническое задание TGWS-CORE](./docs/TECHNICAL_SPECIFICATION.md)
 - [Контракт интеграции ядра с Android/iOS](./docs/INTEGRATION_CONTRACT.md)
 - [Техническое задание мобильных приложений TGWS-CLODEX](https://github.com/Kust3r3nk0/TGWS-CLODEX/blob/main/docs/TECHNICAL_SPECIFICATION.md)
-
+- [Политика соответствия и синхронизации с Flowseal upstream](./docs/UPSTREAM_COMPATIBILITY_AND_SYNC.md)
+- [Зафиксированный upstream baseline](./upstream/BASELINE.md)
+- [Матрица функциональной совместимости](./upstream/COMPATIBILITY_MATRIX.md)
+- [Журнал изменений upstream](./upstream/CHANGELOG.md)
+- [Реестр платформенных отклонений](./upstream/DEVIATIONS.md)
+- [Стратегия differential/regression тестирования](./upstream/TESTING_STRATEGY.md)
