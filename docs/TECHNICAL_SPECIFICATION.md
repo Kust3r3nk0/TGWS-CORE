@@ -11,7 +11,7 @@
 
 Создать **общее переносимое ядро локального MTProto/WebSocket-прокси** для нативных мобильных приложений Android и iOS. За основу поведения берётся оригинальный [TG WS Proxy от Flowseal](https://github.com/Flowseal/tg-ws-proxy), но реализация TGWS-CORE разрабатывается **с нуля**, а не путём копирования старого TGWS-Android.
 
-Референс изучен на коммите [307a384ab7f522e34bb1a045884d0bd90f40bee5](https://github.com/Flowseal/tg-ws-proxy/commit/307a384ab7f522e34bb1a045884d0bd90f40bee5) (2026-10-30); при изменениях upstream требуется отдельное ревью совместимости.
+Исходная точка инвентаризации на 2026-11-29: Flowseal TG-WS Proxy v1.12.0, commit [3fc8b9ee984fc36f52d59b2323735dc8d681864d](https://github.com/Flowseal/tg-ws-proxy/commit/3fc8b9ee984fc36f52d59b2323735dc8d681864d). Это baseline-кандидат, а не доказательство реализованной совместимости. См. [UPSTREAM_COMPATIBILITY_AND_SYNC.md](./UPSTREAM_COMPATIBILITY_AND_SYNC.md).
 
 **Правило разделения:** ядро не содержит Android/SwiftUI, разрешений ОС, экранов, lifecycle foreground service, политик App Store и Telegram SDK; эти задачи принадлежат TGWS-CLODEX.
 
