@@ -165,3 +165,11 @@ CREATED / STARTING / RUNNING / STOPPING / STOPPED / ERROR.
 5. Release notes с breaking changes и миграционными требованиями.
 
 **Связанные документы:** [TGWS-CORE — ТЗ](./TECHNICAL_SPECIFICATION.md), [TGWS-CLODEX — ТЗ](https://github.com/Kust3r3nk0/TGWS-CLODEX/blob/main/docs/TECHNICAL_SPECIFICATION.md).
+
+## 10. Upstream compatibility metadata
+
+Мобильное приложение должно получать из CORE (или из подписанного build manifest) следующие метаданные: `core_version`, `abi_version`, `upstream_stable_tag`, `upstream_commit_sha`, `upstream_main_sha_at_build`, `parity_status` и идентификатор списка известных отклонений. Эти поля не содержат пользовательских данных.
+
+CORE обязан предоставлять capabilities, а не только номер версии. Приложение не включает UI-опцию, если capability отсутствует или не подтверждена тестами на соответствующей платформе. При неподдерживаемой версии ABI запуск блокируется безопасным сообщением.
+
+Точная семантика parity и правила обновления заданы в [UPSTREAM_COMPATIBILITY_AND_SYNC.md](./UPSTREAM_COMPATIBILITY_AND_SYNC.md). Отставание от upstream не скрывается за собственной нумерацией TGWS.
